@@ -43,12 +43,59 @@ namespace SimpleCalculator
         }
 
 
-        private void label1_Click(object sender, EventArgs e)
+        private void multiplyButton_Click(object sender, EventArgs e)
+        {
+            double firstNumber;
+            double secondNumber;
+
+            if (double.TryParse(firstNumTextBox.Text, out firstNumber) == false ||
+                double.TryParse(secondNumTextBox.Text, out secondNumber) == false)
+            {
+                MessageBox.Show("Please enter valid numbers.");
+                return;
+            }
+
+            double result = firstNumber * secondNumber;
+
+            resultTextBox.Text = "Result: " + result;
+        }
+
+        private void divideButton_Click(object sender, EventArgs e)
+        {
+            double firstNumber;
+            double secondNumber;
+
+            if (double.TryParse(firstNumTextBox.Text, out firstNumber) == false ||
+                double.TryParse(secondNumTextBox.Text, out secondNumber) == false)
+            {
+                MessageBox.Show("Please enter valid numbers.");
+                return;
+            }
+
+            if (secondNumber == 0)
+            {
+                MessageBox.Show("Cannot divide by zero.");
+                return;
+            }
+
+            if (firstNumber == 0)
+            {
+                MessageBox.Show("Cannot divide by zero.");
+                return;
+            }
+                
+
+            double result = firstNumber / secondNumber;
+
+            resultTextBox.Text = "Result: " + result;
+        }
+
+        private void textBox2_TextChanged(object sender, EventArgs e)
         {
 
         }
 
-        private void textBox2_TextChanged(object sender, EventArgs e)
+        private void Form1_Load(object sender, EventArgs e)
         {
 
         }
