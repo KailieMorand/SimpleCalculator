@@ -96,11 +96,12 @@
             firstNumTextBox.BackColor = Color.AliceBlue;
             firstNumTextBox.Font = new Font("Footlight MT Light", 19.8000011F, FontStyle.Regular, GraphicsUnit.Point, 0);
             firstNumTextBox.ForeColor = Color.BlueViolet;
-            firstNumTextBox.Location = new Point(513, 153);
+            firstNumTextBox.Location = new Point(162, 153);
             firstNumTextBox.Name = "firstNumTextBox";
             firstNumTextBox.Size = new Size(125, 42);
             firstNumTextBox.TabIndex = 5;
             firstNumTextBox.TextAlign = HorizontalAlignment.Center;
+            firstNumTextBox.TextChanged += firstNumTextBox_TextChanged;
             // 
             // resultTextBox
             // 
@@ -119,7 +120,7 @@
             secondNumTextBox.BackColor = Color.AliceBlue;
             secondNumTextBox.Font = new Font("Footlight MT Light", 19.8000011F, FontStyle.Regular, GraphicsUnit.Point, 0);
             secondNumTextBox.ForeColor = Color.BlueViolet;
-            secondNumTextBox.Location = new Point(167, 153);
+            secondNumTextBox.Location = new Point(515, 153);
             secondNumTextBox.Name = "secondNumTextBox";
             secondNumTextBox.Size = new Size(125, 42);
             secondNumTextBox.TabIndex = 7;

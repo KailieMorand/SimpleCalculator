@@ -83,7 +83,7 @@ namespace SimpleCalculator
                 MessageBox.Show("Cannot divide by zero.");
                 return;
             }
-                
+
 
             double result = firstNumber / secondNumber;
 
@@ -96,6 +96,11 @@ namespace SimpleCalculator
         }
 
         private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void firstNumTextBox_TextChanged(object sender, EventArgs e)
         {
 
         }
